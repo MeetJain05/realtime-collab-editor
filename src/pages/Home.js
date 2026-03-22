@@ -79,7 +79,7 @@ const Home = () => {
       <footer>
         <h4>
           Built by &nbsp;
-          <a href="https://github.com/meetjain">Meet Jain</a>
+          <a href="https://github.com/MeetJain05">Meet Jain</a>
         </h4>
       </footer>
     </div>
